@@ -1,0 +1,45 @@
+{
+  "name": "openclaw-ollama-proxy",
+  "version": "1.0.0",
+  "description": "Ollama local LLM proxy plugin for OpenClaw",
+  "main": "src/proxies/base-proxy.js",
+  "scripts": {
+    "start:qwen": "node src/proxies/qwen-proxy.js",
+    "start:deepseek": "node src/proxies/deepseek-proxy.js",
+    "start:all": "concurrently \"npm run start:qwen\" \"npm run start:deepseek\"",
+    "test": "node tests/test-proxy.js",
+    "lint": "eslint src/**/*.js",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": [
+    "openclaw",
+    "ollama",
+    "proxy",
+    "local-llm",
+    "qwen",
+    "deepseek",
+    "ai",
+    "assistant"
+  ],
+  "author": "silver-wen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/silver-wen/openclaw-ollama-proxy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/silver-wen/openclaw-ollama-proxy/issues"
+  },
+  "homepage": "https://github.com/silver-wen/openclaw-ollama-proxy#readme",
+  "dependencies": {
+    "http": "0.0.1-security"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
